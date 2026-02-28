@@ -1,0 +1,2 @@
+- Download Godot (not the .NET version)
+- Choose "Compatibility" as renderer
